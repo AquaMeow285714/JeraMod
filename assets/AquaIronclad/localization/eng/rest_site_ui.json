@@ -1,0 +1,5 @@
+{
+  "OPTION_AQUA_STARGAZE.name": "Stargaze",
+  "OPTION_AQUA_STARGAZE.description": "Transform [blue]{Cards}[/blue] cards.",
+  "OPTION_AQUA_STARGAZE.descriptionDisabled": "[red]Not enough transformable cards.[/red]"
+}

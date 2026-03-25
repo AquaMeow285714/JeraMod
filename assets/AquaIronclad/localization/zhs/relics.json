@@ -1,0 +1,23 @@
+{
+  "STARTER_RELIC.title": "初始遗物",
+  "STARTER_RELIC.description": "战斗开始时，获得 [blue]{Block}[/blue] 点[gold]格挡[/gold]。",
+    "AQUA_EGGPLANT.title": "Aqua的茄子",
+  "AQUA_EGGPLANT.description": "在每场战斗开始时，获得1瓶[blue]点金药水[/blue]。",
+  "AQUA_EGGPLANT_TWO.title": "Aqua的茄子二号",
+  "AQUA_EGGPLANT_TWO.description": "所有[gold]打击[/gold]和[blue]防御[/blue]附魔[green]黎娅的碎霜[/green]。",
+  "AQUA_EGGPLANT_THREE.title": "Aqua的茄子三号",
+"AQUA_EGGPLANT_THREE.description": "你可以在休息处进行观星。 观星：变化 2 张牌。",
+  "AQUA_EGGPLANT_FOUR.title": "Aqua的茄子四号",
+  "AQUA_EGGPLANT_FOUR.description": "战斗结束时，若你在本场战斗中没有受到伤害，则额外获得一个随机遗物。",
+    "AQUA_EGGPLANT_FIVE.title": "Aqua的茄子五号",
+  "AQUA_EGGPLANT_FIVE.description": "每个回合开始时，获得{Energy}点能量。受到伤害后，休眠[blue]{Turns}[/blue]个回合。",
+   "MUSHROOM_ONE.title": "蘑菇一号",
+  "MUSHROOM_ONE.description": "战斗开始时选择一项：你在本场战斗中，不受易伤影响。或你在本场战斗中，不受虚弱影响。",
+    "MUSHROOM_TWO.title": "蘑菇二号",
+  "MUSHROOM_TWO.description": "你在商店中移除卡牌的费用起始为[gold]25[/gold]。",
+  "MUSHROOM_THREE.title": "蘑菇三号",
+  "MUSHROOM_THREE.description": "拾起时，从20张随机牌中选择3张并记录。将一张[gold]课本[/gold]加入你的牌组。",
+    "MUSHROOM_THREE.selectionScreenPrompt": "选择3张要记录的牌"
+
+
+}

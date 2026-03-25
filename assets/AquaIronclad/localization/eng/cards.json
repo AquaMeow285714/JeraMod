@@ -1,0 +1,22 @@
+{
+  "MY_STRIKE.title": "Strike",
+  "MY_STRIKE.description": "Deal {Damage:diff()} damage.",
+  "MY_DEFEND.title": "Defend",
+  "MY_DEFEND.description": "Gain {Block:diff()} [gold]Block[/gold].",
+  "SIGNATURE_STRIKE.title": "Signature Strike",
+  "SIGNATURE_STRIKE.description": "Deal {Damage:diff()} damage.\nGain {Strength:diff()} [gold]Strength[/gold].",
+  "SIGNATURE_SKILL.title": "Signature Skill",
+  "SIGNATURE_SKILL.description": "Gain {Block:diff()} [gold]Block[/gold].\nDraw {Draw:diff()} card.",
+  "IRON_SLASH.title": "Iron Slash",
+"IRON_SLASH.description": "Deal {Damage:diff()} damage.",
+"IRON_GUARD.title": "Iron Guard",
+"IRON_GUARD.description": "Gain {Block:diff()} [gold]Block[/gold].",
+"NEOW_NAME": "TEST EPITHET",
+"NEOW_TITLE": "TEST TITLE",
+  "MUSHROOM_CHOOSE_NO_VULNERABLE_CARD.title": "Vulnerable Immunity",
+  "MUSHROOM_CHOOSE_NO_VULNERABLE_CARD.description": "This combat, you are unaffected by Vulnerable.",
+  "MUSHROOM_CHOOSE_NO_WEAK_CARD.title": "Weak Immunity",
+  "MUSHROOM_CHOOSE_NO_WEAK_CARD.description": "This combat, you are unaffected by Weak.",
+  "TEXTBOOK.title": "Textbook",
+  "TEXTBOOK.description": "Choose 1 of the 3 recorded cards and add it to your hand. Exhaust."
+}

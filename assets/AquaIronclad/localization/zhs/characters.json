@@ -1,0 +1,15 @@
+{
+  "AQUA_IRONCLAD.title": "我的角色",
+  "AQUA_IRONCLAD.description": "一个拥有独特机制的自定义角色。\n请替换为你的角色描述。",
+  "AQUA_IRONCLAD.aromaPrinciple": "[sine][color=#4FC3F7]我已准备好冒险。[/color][/sine]",
+  "AQUA_IRONCLAD.cardsModifierDescription": "我的角色的卡牌将出现在奖励和商店中。",
+  "AQUA_IRONCLAD.cardsModifierTitle": "我的角色卡牌",
+  "AQUA_IRONCLAD.eventDeathPrevention": "我不会在这里倒下。",
+  "AQUA_IRONCLAD.goldMonologue": "[sine]每一枚金币都很重要。[/sine]",
+  "AQUA_IRONCLAD.possessiveAdjective": "他的",
+  "AQUA_IRONCLAD.pronounObject": "他",
+  "AQUA_IRONCLAD.pronounPossessive": "他的",
+  "AQUA_IRONCLAD.pronounSubject": "他",
+  "AQUA_IRONCLAD.titleObject": "我的角色",
+  "AQUA_IRONCLAD.unlockText": "我的角色已准备就绪。"
+}

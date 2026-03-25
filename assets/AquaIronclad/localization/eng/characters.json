@@ -1,0 +1,15 @@
+{
+  "AQUA_IRONCLAD.title": "My Character",
+  "AQUA_IRONCLAD.description": "A custom character with unique mechanics.\nReplace this with your character's description.",
+  "AQUA_IRONCLAD.aromaPrinciple": "[sine][color=#4FC3F7]I am ready for adventure.[/color][/sine]",
+  "AQUA_IRONCLAD.cardsModifierDescription": "My Character cards will now appear in rewards and shops.",
+  "AQUA_IRONCLAD.cardsModifierTitle": "My Character Cards",
+  "AQUA_IRONCLAD.eventDeathPrevention": "I won't fall here.",
+  "AQUA_IRONCLAD.goldMonologue": "[sine]Every coin counts.[/sine]",
+  "AQUA_IRONCLAD.possessiveAdjective": "his",
+  "AQUA_IRONCLAD.pronounObject": "him",
+  "AQUA_IRONCLAD.pronounPossessive": "his",
+  "AQUA_IRONCLAD.pronounSubject": "he",
+  "AQUA_IRONCLAD.titleObject": "My Character",
+  "AQUA_IRONCLAD.unlockText": "My Character is ready to play."
+}

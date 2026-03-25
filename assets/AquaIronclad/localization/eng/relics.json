@@ -1,0 +1,24 @@
+{
+  "STARTER_RELIC.title": "Starter Relic",
+  "STARTER_RELIC.description": "At the start of combat, gain [blue]{Block}[/blue] [gold]Block[/gold].",
+  "AQUA_EGGPLANT.title": "Aqua's Eggplant",
+  "AQUA_EGGPLANT.description": "At the start of each combat, gain 1 [blue]Midas Potion[/blue].",
+  "AQUA_EGGPLANT_TWO.title": "Aqua's Eggplant II",
+  "AQUA_EGGPLANT_TWO.description": "Enchant all [gold]Strikes[/gold] and [blue]Defends[/blue] with [green]Liya's Shattered Frost[/green].",
+  "AQUA_EGGPLANT_THREE.title": "Aqua Eggplant Three",
+"AQUA_EGGPLANT_THREE.description": "You can Stargaze at Rest Sites. NL Stargaze: Transform 2 cards.",
+  "AQUA_EGGPLANT_FOUR.title": "Aqua Eggplant Four",
+  "AQUA_EGGPLANT_FOUR.description": "At the end of combat, if you took no damage this combat, obtain an additional random relic.",
+   "AQUA_EGGPLANT_FIVE.title": "Aqua Eggplant Five",
+  "AQUA_EGGPLANT_FIVE.description": "At the start of each turn, gain {Energy}. After taking damage, sleep for [blue]{Turns}[/blue] turns.",
+ "MUSHROOM_ONE.title": "Mushroom One",
+  "MUSHROOM_ONE.description": "At the start of combat, choose one: this combat, you are unaffected by Vulnerable. Or this combat, you are unaffected by Weak.",
+    "MUSHROOM_TWO.title": "Mushroom Two",
+  "MUSHROOM_TWO.description": "Card removal in shops starts at [gold]25[/gold].",
+    "MUSHROOM_THREE.title": "Mushroom Three",
+  "MUSHROOM_THREE.description": "When obtained, choose 3 cards from 20 random cards and record them. Add a [gold]Textbook[/gold] to your deck.",
+    "MUSHROOM_THREE.selectionScreenPrompt": "Choose 3 cards to record"
+
+
+
+}

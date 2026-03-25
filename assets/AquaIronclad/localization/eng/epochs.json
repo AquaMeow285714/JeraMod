@@ -1,0 +1,7 @@
+{
+  "SILENT1_EPOCH.description": "Test_description",
+  "SILENT1_EPOCH.title": "Test_title",
+  "SILENT1_EPOCH.unlock": "[green]静默猎手[/green]潜行轻松地绕过了看守们，再一次进入了[gold]高塔[/gold]……",
+  "SILENT1_EPOCH.unlockInfo": "{IsRevealed:已经|}以[red]铁甲战士[/red]完成一局游戏{IsRevealed:|来揭示这个历史节点}。",
+  "SILENT1_EPOCH.unlockText": "解锁[green]静默猎手[/green]成为一名可玩角色。"
+}
