@@ -1,8 +1,14 @@
 {
   "AQUA_ACT2_ANCIENT.title": "测试先祖",
   "AQUA_ACT2_ANCIENT.epithet": "调试中",
+
   "AQUA_ACT2_ANCIENT.pages.INITIAL.description": "……",
   "AQUA_ACT2_ANCIENT.talk.firstVisitEver.0-0.ancient": "……",
+
   "AQUA_ACT2_ANCIENT.pages.INITIAL.options.CONTINUE.title": "继续",
-  "AQUA_ACT2_ANCIENT.pages.INITIAL.options.CONTINUE.description": "什么也不发生。"
+  "AQUA_ACT2_ANCIENT.pages.INITIAL.options.CONTINUE.description": "继续回复",
+
+  "AQUA_ACT2_ANCIENT.pages.RESULT.description": "结束回复",
+  "AQUA_ACT2_ANCIENT.pages.RESULT.options.LEAVE.title": "离开",
+  "AQUA_ACT2_ANCIENT.pages.RESULT.options.LEAVE.description": "结束事件。"
 }

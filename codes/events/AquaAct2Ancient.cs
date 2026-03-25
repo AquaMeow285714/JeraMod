@@ -108,9 +108,30 @@ public sealed class AquaAct2Ancient : AncientEventModel
         }
     }
 
-    private Task OnContinueSelected()
-    {
-        FileLogger.Write("[AquaAct2Ancient] OnContinueSelected");
-        return Task.CompletedTask;
-    }
+private Task OnContinueSelected()
+{
+    FileLogger.Write("[AquaAct2Ancient] OnContinueSelected");
+
+    var leaveOption = new EventOption(
+        this,
+        OnLeaveSelected,
+        "AQUA_ACT2_ANCIENT.pages.RESULT.options.LEAVE",
+        true,
+        true
+    );
+
+    SetEventState(
+        L10NLookup("AQUA_ACT2_ANCIENT.pages.RESULT.description"),
+        new[] { leaveOption }
+    );
+
+    return Task.CompletedTask;
+}
+private Task OnLeaveSelected()
+{
+    FileLogger.Write("[AquaAct2Ancient] OnLeaveSelected");
+
+    SetEventFinished(L10NLookup("AQUA_ACT2_ANCIENT.pages.RESULT.description"));
+    return Task.CompletedTask;
+}
 }
